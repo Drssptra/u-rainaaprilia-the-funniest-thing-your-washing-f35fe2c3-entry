@@ -1,7 +1,7 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LINE = "I swallowed one sock per load for a year and you still call it a mystery — baby, that's not a malfunction, that's rent.";
+const LINE = "One sock per load disappears inside me and you still interrogate the dryer — I ate it, baby, and I'm not even sorry.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
